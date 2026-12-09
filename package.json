@@ -1,0 +1,47 @@
+{
+  "name": "dsh-confluence-wiki",
+  "description": "Confluence wiki for DeepSeek Harness: pull spaces and pages into a local Markdown cache and give agents wiki_search / wiki_list_pages / wiki_read / wiki_sync tools",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/**/*.js",
+    "lib/**/*.js.map",
+    "src",
+    "LICENSE"
+  ],
+  "license": "Apache-2.0",
+  "engines": {
+    "dsh": ">=0.2.2-rc.3",
+    "node": ">=24.9.0"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "dsh-plugin",
+    "confluence",
+    "wiki",
+    "documentation"
+  ],
+  "scripts": {
+    "build": "tsdown -c tsdown.config.ts",
+    "watch": "tsdown -c tsdown.config.ts --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "devDependencies": {
+    "@deepseek-ai/cordis": "^4.1.0",
+    "@deepseek-ai/dsh-agent": "^0.2.2-rc.3",
+    "@deepseek-ai/dsh-system-prompt": "^0.2.2-rc.3",
+    "@deepseek-ai/dsh-tools": "^0.2.2-rc.3",
+    "@types/node": "^24.19.2",
+    "tsdown": "0.22.2",
+    "typescript": "~5.7.2",
+    "vitest": "^3.0.0"
+  }
+}
