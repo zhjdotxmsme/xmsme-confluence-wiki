@@ -80,13 +80,13 @@ dsh web
 
 ### 方式二：凭据记录（推荐，可随时轮换）
 
-在 DSH 凭据仓库写入记录 `dsh-confluence-wiki/confluence`：
+在 DSH 凭据仓库写入记录 `xmsme-confluence-wiki/confluence`：
 
 ```yaml
 # ~/.dsh/.credentials.yaml
 version: 1
 records:
-  dsh-confluence-wiki/confluence:
+  xmsme-confluence-wiki/confluence:
     kind: grant
     payload:
       token: 你的 API Token
