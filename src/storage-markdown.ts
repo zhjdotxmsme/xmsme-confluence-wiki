@@ -7,7 +7,7 @@
  * as the Markdown it corresponds to, and an unknown macro contributes its
  * text children rather than being dropped.
  *
- * @module dsh-confluence-wiki/storage-markdown
+ * @module xmsme-confluence-wiki/storage-markdown
  */
 import { decodeEntities, elementChildren, findElement, findElements, parseXml, textContent, type XmlNode } from './xml-parser.ts'
 

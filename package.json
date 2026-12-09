@@ -1,5 +1,5 @@
 {
-  "name": "dsh-confluence-wiki",
+  "name": "xmsme-confluence-wiki",
   "description": "Confluence wiki for DeepSeek Harness: pull spaces and pages into a local Markdown cache and give agents wiki_search / wiki_list_pages / wiki_read / wiki_sync tools",
   "version": "0.1.0",
   "type": "module",
@@ -26,6 +26,7 @@
     "node": ">=24.9.0"
   },
   "keywords": [
+    "xmsme",
     "dsh",
     "deepseek-harness",
     "dsh-plugin",

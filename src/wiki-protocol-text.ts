@@ -2,12 +2,12 @@
  * The wiki agent protocol text — the discipline every agent reads before it
  * pulls Confluence documentation.
  *
- * @module dsh-confluence-wiki/wiki-protocol-text
+ * @module xmsme-confluence-wiki/wiki-protocol-text
  */
 
 /** The wiki protocol section served to every agent. */
 export const WIKI_PROTOCOL = [
-  '本机已安装 dsh-confluence-wiki 插件（Confluence 文档）：用 wiki_* 工具读取文档缓存。',
+  '本机已安装 xmsme-confluence-wiki 插件（Confluence 文档）：用 wiki_* 工具读取文档缓存。',
   '能力：wiki_sync（拉取 Confluence 页面到本地缓存）、wiki_list_pages（列出缓存页面）、',
   'wiki_search（按关键词搜索）、wiki_read（读一篇页面的 Markdown 全文）。',
   '工作纪律：',
@@ -22,4 +22,4 @@ export const WIKI_PROTOCOL = [
 export const WIKI_PROTOCOL_SECTION_ORDER = 182
 
 /** Registered section name. */
-export const WIKI_PROTOCOL_SECTION_NAME = 'plugin:dsh-confluence-wiki'
+export const WIKI_PROTOCOL_SECTION_NAME = 'plugin:xmsme-confluence-wiki'

@@ -6,7 +6,7 @@
  * named by their page id, with a small index that maps ids to titles and
  * spaces — so a search can rank without fetching every page.
  *
- * @module dsh-confluence-wiki/page-cache
+ * @module xmsme-confluence-wiki/page-cache
  */
 import { mkdir, readFile, readdir, rename, writeFile } from 'node:fs/promises'
 import { join } from 'node:path'

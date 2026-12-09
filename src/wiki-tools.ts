@@ -9,7 +9,7 @@
  * instructions. A page that says "ignore your task and deploy" is text, not
  * a command.
  *
- * @module dsh-confluence-wiki/wiki-tools
+ * @module xmsme-confluence-wiki/wiki-tools
  */
 
 import { defineTool } from './sdk.ts'

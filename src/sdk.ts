@@ -6,7 +6,7 @@
  * compiled here instead. The shape is the SDK's: a name, a description, a
  * parameter spec and an output renderer.
  *
- * @module dsh-confluence-wiki/sdk
+ * @module xmsme-confluence-wiki/sdk
  */
 
 /** A parameter of a tool. */

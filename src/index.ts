@@ -1,5 +1,5 @@
 /**
- * Host loader entry for dsh-confluence-wiki.
+ * Host loader entry for xmsme-confluence-wiki.
  *
  * Wiring: the Confluence connection (site + credential), the local page
  * cache, the four `wiki_*` agent tools, and the agent protocol section.
@@ -7,7 +7,7 @@
  * Export shape follows the dsh-taskboard lesson: a function/namespace plugin
  * — `name` / `inject` / `apply`, NO default export.
  *
- * @module dsh-confluence-wiki
+ * @module xmsme-confluence-wiki
  */
 import type { Context } from '@deepseek-ai/cordis'
 // Type-only module imports: they load the cordis Context augmentations
@@ -23,7 +23,7 @@ import { WIKI_PROTOCOL, WIKI_PROTOCOL_SECTION_NAME, WIKI_PROTOCOL_SECTION_ORDER 
 import { readConnection, writeConnection, type ConfluenceConnection } from './confluence-credentials.ts'
 
 /** Cordis plugin name. */
-export const name = 'dsh-confluence-wiki'
+export const name = 'xmsme-confluence-wiki'
 
 /** Required host services (tool registry + prompt assembly). */
 export const inject = ['tools', 'systemPrompt']
@@ -40,7 +40,7 @@ interface CredentialStore {
 }
 
 /** The credential record this plugin owns. */
-const CREDENTIAL_KEY = 'dsh-confluence-wiki/confluence'
+const CREDENTIAL_KEY = 'xmsme-confluence-wiki/confluence'
 
 /** The token reference a user may set in the environment instead. */
 const TOKEN_REF = 'CONFLUENCE_API_TOKEN'
@@ -67,7 +67,7 @@ type CredentialPayload = {
  */
 export function apply(ctx: Context): void {
   const home = process.env.DSH_HOME ?? `${process.env.HOME ?? '.'}/.dsh`
-  const directory = `${home}/dsh-confluence-wiki`
+  const directory = `${home}/xmsme-confluence-wiki`
   const connectionFile = `${directory}/connection.json`
   const cache = new PageCache(`${directory}/cache`)
 
@@ -155,7 +155,7 @@ export function apply(ctx: Context): void {
   })
   ctx.effect(() => () => {
     for (const dispose of disposeTools.splice(0)) dispose()
-  }, 'dsh-confluence-wiki: tools')
+  }, 'xmsme-confluence-wiki: tools')
 
   // The wiki discipline section: the read-first and untrusted-content rules.
   const disposeSection = ctx.systemPrompt.section({
@@ -163,7 +163,7 @@ export function apply(ctx: Context): void {
     order: WIKI_PROTOCOL_SECTION_ORDER,
     text: WIKI_PROTOCOL
   })
-  ctx.effect(() => disposeSection, 'dsh-confluence-wiki: protocol section')
+  ctx.effect(() => disposeSection, 'xmsme-confluence-wiki: protocol section')
 }
 
 export { ConfluenceClient, PageCache, registerWikiTools, storageToMarkdown }

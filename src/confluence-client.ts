@@ -6,7 +6,7 @@
  * header's `rel="next"`. A page body comes back as storage-format XHTML
  * unless a body format is asked for.
  *
- * @module dsh-confluence-wiki/confluence-client
+ * @module xmsme-confluence-wiki/confluence-client
  */
 
 /** One Confluence space. */
@@ -54,7 +54,7 @@ export class ConfluenceClient {
       headers: {
         Authorization: this.authorization(),
         Accept: 'application/json',
-        'User-Agent': 'dsh-confluence-wiki',
+        'User-Agent': 'xmsme-confluence-wiki',
         ...init?.headers
       }
     })

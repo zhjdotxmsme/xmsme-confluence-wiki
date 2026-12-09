@@ -10,7 +10,7 @@
  * text, CDATA sections, comments, processing instructions and the five
  * predefined entities plus numeric ones.
  *
- * @module dsh-confluence-wiki/xml-parser
+ * @module xmsme-confluence-wiki/xml-parser
  */
 
 /** One parsed node. */

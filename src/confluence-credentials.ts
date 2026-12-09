@@ -5,7 +5,7 @@
  * own file; the token lives in the harness credential seam, so there is one
  * copy of the secret, in the place the user can already see and revoke it.
  *
- * @module dsh-confluence-wiki/confluence-credentials
+ * @module xmsme-confluence-wiki/confluence-credentials
  */
 import { mkdir, readFile, rename, writeFile } from 'node:fs/promises'
 import { dirname } from 'node:path'
