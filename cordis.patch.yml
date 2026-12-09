@@ -1,0 +1,7 @@
+# dsh-confluence-wiki is a Web-profile bundle: the row inserts the host
+# plugin (exports "."), which runs in the host process and owns the
+# Confluence connection, the page cache and the four `wiki_*` agent tools.
+# The plugin holds no configuration of its own, so the row carries none.
+- insert:
+    - id: dsh-confluence-wiki
+      name: dsh-confluence-wiki
